@@ -1,0 +1,6 @@
+HeadMouse MG24 — panel y firmware
+Copyright (c) 2026. Todos los derechos reservados.
+
+Se permite usar este software tal como se entrega, con el dispositivo HeadMouse.
+No se permite copiarlo, modificarlo, descompilarlo, aplicarle ingeniería inversa
+ni redistribuirlo, total o parcialmente, sin autorización escrita del autor.
